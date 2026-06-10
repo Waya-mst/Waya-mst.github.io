@@ -45,7 +45,7 @@ export default function About() {
           </h2>
 
           <p className="mb-3 px-4">
-            2002年生まれ。現在は慶応義塾大学 理工学部 情報工学科 藤代研究室に所属。
+            2002年生まれ。現在は慶応義塾大学 理工学研究科 斉藤英雄研究室所属。
           </p>
 
           <p className="mb-1 px-4">
@@ -57,7 +57,7 @@ export default function About() {
           </p>
 
           <p className="mb-1 px-4">
-            趣味はゲームやアニメ鑑賞。毎年2月頃に開催される色々な美大の卒業制作展に行くのが好き。
+            趣味はギターと格闘ゲーム。色々な美大の卒業制作展に行くのが好き。
           </p>
 
           <p className="mb-1 px-4">

@@ -53,6 +53,31 @@ export default function Works() {
         </h1>
 
         <p className="text-xl font-semibold mb-1 px-3">
+          Vulkanを使ったレイトレーシングの実装(2025)
+        </p>
+        <p className="mb-1 px-4">
+          Vulkanの拡張機能を用いてレイトレーシングを実装(C++)<br/>
+          tinygltfを用いたモデル読み込み、GGXマテリアルの実装を行なった。<br/>
+          現在ImGuiを用いたUIの実装を行っている。
+        </p>
+        <a
+          href="https://github.com/Waya-mst/rtcamp11_Maple"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="transition-shadow hover:shadow-md">
+          <p className="mb-6 px-4 transition-all duration-200 hover:text-shadow">
+            リポジトリはこちら
+          </p>
+        </a>
+        <Image
+          src="/image/RT11.png"
+          alt="Example Image"
+          width={500}             // 必ず幅を指定
+          height={300}
+          className="px-4 mb-16"
+        />
+
+        <p className="text-xl font-semibold mb-1 px-3">
           Three.jsを使ったポートフォリオサイト(2024)
         </p>
         <p className="mb-6 px-4">
@@ -64,23 +89,6 @@ export default function Works() {
             </a>
           に表示されているシーンはThree.jsを用いて実装している。順次更新予定。
         </p>
-
-
-        <p className="text-xl font-semibold mb-1 px-3">
-          Vulkanを使ったレイトレーシングの実装(2024)
-        </p>
-        <p className="mb-1 px-4">
-          Vulkanの拡張機能を用いてレイトレーシングを実装(C++) 現在ImGuiを用いたUIの実装を行っている。
-        </p>
-        <a
-          href="https://github.com/Waya-mst/VulkanRaytracing"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="transition-shadow hover:shadow-md">
-          <p className="mb-6 px-4 transition-all duration-200 hover:text-shadow">
-            リポジトリはこちら
-          </p>
-        </a>
 
         <p className="text-xl font-semibold mb-1 px-3">
           vufoliaを用いたUnityでのARアプリ開発(2024)
