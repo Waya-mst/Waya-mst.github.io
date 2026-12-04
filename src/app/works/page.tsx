@@ -91,7 +91,7 @@ export default function Works() {
         </p>
 
         <p className="text-xl font-semibold mb-1 px-3">
-          vufoliaを用いたUnityでのARアプリ開発(2024)
+          vuforiaを用いたUnityでのARアプリ開発(2024)
         </p>
         <p className="mb-5 px-4">
           ARアプリの開発(C#)およびアプリ内で使用する3Dモデル制作を担当
